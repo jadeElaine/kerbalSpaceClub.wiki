@@ -5,7 +5,9 @@
 3) Install Sourcetree
 
 4) Clone a new repository in Sourcetree
+
   Source URL: "git@github.com:jadeElaine/kerbalSpaceClub.git"
+
   Destination Path: "/Users/[YOUR USERNAME]/Library/Application Support/Steam/steamapps/common/Kerbal Space Program"
 
 5) Copy the files in your renamed folder on top of the repository checkout - selecting apply-to-all and replace
